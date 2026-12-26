@@ -70,7 +70,8 @@ h2,.title{font-size:1rem;letter-spacing:1px}
 .stamps .pixel{transform:scale(1.25);margin-right:3px}
 article{display:grid;grid-template-columns:36% minmax(0,1fr);gap:18px;padding:18px;align-items:center;background:#fff}
 article[hidden]{display:none}
-article+article{border-top:1px solid #8fa7c5;background:#f1f6fd}
+article+article{border-top:1px solid #8fa7c5}
+article:nth-child(even){background:#f1f6fd}
 .cover{width:100%;border:1px solid #526f99;background:#d1deee;padding:4px;box-shadow:var(--raised);font-size:.87rem}
 .cover img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid #142c4a}
 .cover span{display:block;margin:4px 0 0}
@@ -82,7 +83,9 @@ h3 button{font-weight:bold;text-align:left;text-decoration:underline}
 .en{font:normal .87rem/1.6 Tahoma,sans-serif;color:#516388;margin:2px 0 8px}
 .badge{font:bold 12px/1.3 Tahoma,sans-serif;color:#9f2110;border:1px solid #cb785d;background:#ffefe6;box-shadow:inset 1px 1px #fff;padding:2px 5px}
 .green{color:#125437;border-color:#619571;background:#e1f6de}
-.card p{font-size:.95rem;line-height:1.75}
+.facts{margin:9px 0 0;display:grid;grid-template-columns:4.3em minmax(0,1fr);gap:5px 9px;font-size:.94rem;line-height:1.68}
+.facts dt{color:#295389;font-weight:700;white-space:nowrap}
+.facts dd{margin:0;overflow-wrap:anywhere;text-wrap:pretty}
 .actions{justify-content:space-between;gap:6px;flex-wrap:wrap;border-top:1px dotted #8eaccd;padding-top:10px;margin-top:12px;font-size:.88rem;color:#314e70}
 .cta{gap:8px;justify-content:center;border:1px solid #775011;box-shadow:inset 1px 1px #fffacd,inset -1px -1px #c47c1b,1px 1px #0002;padding:6px 16px;background:var(--sun);color:#362500;text-decoration:none;font-weight:bold;font-size:.96rem}
 .cta:hover{background:#ffed8a;color:#702300;text-decoration:none}
@@ -155,7 +158,7 @@ code{display:block;overflow-wrap:anywhere;font-size:14px;background:#edf4fc;padd
  .cover{max-width:440px;align-self:center}
  .actions .cta{width:100%;padding:9px}
  .actions{gap:9px}
- .card p{font-size:1rem}
+ .facts{font-size:.94rem;gap:6px}
  footer{flex-wrap:wrap;font-size:.82rem;justify-content:space-between}
  footer div:first-child{flex-basis:100%}
  .paper{padding:12px}

@@ -10,8 +10,8 @@ const games = [
     ],
     "test": true,
     "status": "0.9.0 测试版",
-    "desc": "翻译菜单、物品、技能、对白及谜题线索。可用短码在地图上输入中文，切回英文版后中文标记可能无法正常显示。",
-    "platform": "Steam 2.2.4 · Windows",
+    "desc": "菜单、剧情对白、物品与技能说明、谜题线索和地图标记。",
+    "platform": "Steam · Windows · 2.2.4",
     "images": [
       [
         "log2-08.png",
@@ -32,9 +32,9 @@ const games = [
         "sha": "d3bed65db568acaf4752cb301d2517752d63d5208f6b75124c4511124efd2efa",
         "size": "3.29",
         "updated": "2026-12-26",
-        "target": "Steam Windows 2.2.4 · Build 588981",
+        "target": "Steam · Windows · 2.2.4 · Build 588981",
         "kind": "0.9.0 测试版",
-        "note": "独立副本需要约 1.1 GB，设置和存档与原版共用。请保留多个存档。开发期间曾遇保存异常，复测成功，原因尚未确定。已实测开局，未全程通关。",
+        "note": "独立副本需要约 1.1 GB。可用短码输入中文地图标记。设置和存档与原版共用，请保留多个存档。开发期间曾遇保存异常，复测成功，原因尚未确定。已实测开局，未全程通关。",
         "steps": [
           "备份存档，关闭游戏和地牢编辑器。完整解压后运行 LoG2ZH.exe，选择含 grimrock2.exe 的原版文件夹。",
           "点击“校验原版”，选择 Steam 库和存档目录外尚不存在的新目录，点击“安装汉化”。",
@@ -42,7 +42,8 @@ const games = [
         ],
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/patches-2026-12-26/LoG2ZH-0.9.0-beta.zip"
       }
-    ]
+    ],
+    "save": "与英文版共用存档。英文版可能无法显示中文地图标记。"
   },
   {
     "name": "Brush Burial",
@@ -54,7 +55,7 @@ const games = [
     ],
     "status": "RC6a",
     "test": true,
-    "desc": "菜单、开锁教学、商人对白和剧情字幕均已汉化。与英文版共用存档，自由游玩选章会改写当前关卡和检查点。",
+    "desc": "菜单、操作提示、角色对白、物品说明和剧情字幕。",
     "platform": "Steam · Windows",
     "images": [
       [
@@ -77,7 +78,7 @@ const games = [
         "size": "0.39",
         "updated": "2026-12-26",
         "kind": "RC6a 汉化包",
-        "target": "Windows Steam · Build 17616275",
+        "target": "Steam · Windows · Build 17616275",
         "note": "中文版与英文版共用进度。请备份 Save 和注册表中的解锁、通关及计时数据。自由游玩选章会改写关卡和检查点。",
         "steps": [
           "退出游戏，备份存档和设置。完整解压，保留补丁文件夹。需要 .NET Framework 4.8 和运行中的 Steam。",
@@ -86,7 +87,8 @@ const games = [
         ],
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/patches-2026-12-26/BB-zh-CN-17616275-RC6a.zip"
       }
-    ]
+    ],
+    "save": "与英文版共用存档。自由游玩选章会覆盖关卡和检查点。"
   },
   {
     "name": "Brush Burial: Gutter World",
@@ -99,7 +101,7 @@ const games = [
     ],
     "status": "RC7.2",
     "test": true,
-    "desc": "涵盖操作设置、商店、物品说明和关卡结算。与英文版共用进度，切换背包模式会清空背包。",
+    "desc": "菜单、操作提示、角色对白、物品说明和关卡结算。",
     "platform": "Steam · Windows",
     "images": [
       [
@@ -122,7 +124,7 @@ const games = [
         "size": "3.26",
         "updated": "2026-12-26",
         "kind": "RC7.2 汉化包",
-        "target": "Windows Steam · Build 23025325",
+        "target": "Steam · Windows · Build 23025325",
         "note": "中文版与英文版共用进度。请备份 Save 目录和注册表偏好。切换背包模式会清空背包，勿同时运行两份游戏。手动安装建议预留 4 GB。",
         "steps": [
           "退出游戏，备份存档和设置。完整解压，保留补丁文件夹。需要 .NET Framework 4.8 和运行中的 Steam。",
@@ -131,7 +133,8 @@ const games = [
         ],
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/patches-2026-12-26/GutterWorld-zh-Hans-rc7.2.zip"
       }
-    ]
+    ],
+    "save": "与英文版共用存档。切换背包模式会清空背包。"
   },
   {
     "name": "PARKSIDE",
@@ -142,7 +145,7 @@ const games = [
     ],
     "status": "RC8a",
     "test": true,
-    "desc": "包含菜单、对白、交涉与场景内文字，另有 119 幅中文图文。与英文版共用存档，建议在过场和结局前另存。",
+    "desc": "菜单、角色对白、交涉选项和 119 幅场景图文。",
     "platform": "Steam · Windows",
     "images": [
       [
@@ -165,7 +168,7 @@ const games = [
         "size": "2.31",
         "updated": "2026-12-26",
         "kind": "RC8a 汉化包",
-        "target": "Windows Steam · Build 27333062",
+        "target": "Steam · Windows · Build 27333062",
         "note": "中文版与英文版共用进度。请同时备份存档和注册表。原作过场可能写入 1 号槽，结局前建议另存。结局处可能没有保存提示，无法单凭提示判断是否保存成功。",
         "steps": [
           "退出游戏，备份存档和设置。完整解压，保留补丁文件夹。需要 .NET Framework 4.8 和运行中的 Steam。",
@@ -174,7 +177,8 @@ const games = [
         ],
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/patches-2026-12-26/PARKSIDE-zh-1.0.0-rc8a.zip"
       }
-    ]
+    ],
+    "save": "与英文版共用存档。过场可能改写 1 号存档槽。"
   },
   {
     "name": "Geneforge 1",
@@ -188,7 +192,7 @@ const games = [
     ],
     "status": "RC7a",
     "test": true,
-    "desc": "覆盖 77 个区域的文本和内置界面。可选窗口版或全屏版，新开游戏推荐窗口版，存档与原版分开。",
+    "desc": "界面、剧情对话、任务文本、角色属性和区域说明。",
     "platform": "Steam · Windows",
     "images": [
       [
@@ -211,8 +215,8 @@ const games = [
         "size": "1.40",
         "updated": "2026-12-26",
         "kind": "RC7a 汉化包",
-        "target": "Windows Steam · Build 25955",
-        "note": "推荐从 Windowed 文件夹运行 Install.cmd，进度保存在副本的 Profile 下。根目录版共用原版存档，可能切换显示模式。请从当初解压包的同一层级运行 Uninstall.cmd。",
+        "target": "Steam · Windows · Build 25955",
+        "note": "新开游戏推荐窗口版，存档位于中文副本的 Profile 文件夹。全屏版与英文版共用存档，可能切换显示模式。两版请勿混装，卸载时使用安装时所选目录中的 Uninstall.cmd。",
         "steps": [
           "退出游戏，备份存档和设置。完整解压，保留补丁文件夹。需要 .NET Framework 4.8 和运行中的 Steam。",
           "窗口版运行 Windowed 里的 Install.cmd，全屏版运行根目录的 Install.cmd。选择未改动的英文原版，再选本机固定盘上尚不存在的短英文目录。避开 Steam 库、同步盘和加号。",
@@ -220,7 +224,8 @@ const games = [
         ],
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/patches-2026-12-26/Geneforge1-zh-Hans-25955-rc7a.zip"
       }
-    ]
+    ],
+    "save": "窗口版单独存档，全屏版与英文版共用存档。"
   },
   {
     "name": "Geneforge 2",
@@ -234,7 +239,7 @@ const games = [
     ],
     "status": "RC06B",
     "test": true,
-    "desc": "包含冒险日志、对话、战斗指令和 35 张图中的文字。中文存档独立，拾取栏的“私”表示物品归他人所有。",
+    "desc": "界面、剧情对话、任务文本、冒险日志和战斗指令。",
     "platform": "Steam · Windows",
     "images": [
       [
@@ -257,8 +262,8 @@ const games = [
         "size": "7.79",
         "updated": "2026-12-26",
         "kind": "RC06B 汉化包",
-        "target": "Windows Steam · Build 25956",
-        "note": "存档在副本的 Profile 下。路径请避开加号，迁移只复制完整存档槽。拾取格中的“私”表示物品归他人所有。",
+        "target": "Steam · Windows · Build 25956",
+        "note": "存档位于中文副本的 Profile 文件夹。请勿只复制单个存档文件。拾取栏的“私”表示物品归他人所有。本包适用于原版，不适用于重制版 Infestation。",
         "steps": [
           "退出游戏，备份存档和设置。完整解压，保留补丁文件夹。需要 .NET Framework 4.8 和运行中的 Steam。",
           "运行 Install.cmd。选择未改动的英文原版，再选本机固定盘上尚不存在的短英文目录。避开 Steam 库、同步盘和加号。",
@@ -266,7 +271,8 @@ const games = [
         ],
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/patches-2026-12-26/Geneforge2-zh-Hans-RC06B.zip"
       }
-    ]
+    ],
+    "save": "与英文版分开存档。迁移时请复制完整的存档槽。"
   },
   {
     "name": "Geneforge 3",
@@ -280,7 +286,7 @@ const games = [
     ],
     "status": "RC5",
     "test": true,
-    "desc": "提供角色创建、图鉴、任务和同伴对话汉化。游戏窗口可等比缩放，中文姓名和日志回到英文版时可能乱码。",
+    "desc": "界面、剧情对话、任务文本、角色属性和生物图鉴。",
     "platform": "Steam · Windows",
     "images": [
       [
@@ -303,8 +309,8 @@ const games = [
         "size": "1.21",
         "updated": "2026-12-26",
         "kind": "RC5 汉化包",
-        "target": "Windows Steam · Build 25957",
-        "note": "默认窗口运行，可等比缩放。请备份副本内的 GF3-ZH-Profile。中文姓名、日志和地名退回英文时可能乱码，切换请用英文原档。",
+        "target": "Steam · Windows · Build 25957",
+        "note": "存档位于中文副本的 GF3-ZH-Profile 文件夹。回到英文版时请用原来的英文存档，避免中文姓名、日志和地名乱码。窗口可等比缩放。",
         "steps": [
           "退出游戏，备份存档和设置。完整解压，保留补丁文件夹。需要 .NET Framework 4.8 和运行中的 Steam。",
           "运行 Install.cmd。选择未改动的英文原版，再选本机固定盘上尚不存在的短英文目录。避开 Steam 库、同步盘和加号。",
@@ -312,7 +318,8 @@ const games = [
         ],
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/patches-2026-12-26/Geneforge3-zh-Hans-25957-RC5.zip"
       }
-    ]
+    ],
+    "save": "与英文版分开存档。英文版读取中文存档可能出现乱码。"
   },
   {
     "name": "Geneforge 4",
@@ -326,7 +333,7 @@ const games = [
     ],
     "status": "RC4",
     "test": true,
-    "desc": "包含角色属性、物品、入门教学和地图图注。启动器支持中文角色名，多个中文副本可能共用存档。",
+    "desc": "界面、剧情对话、任务文本、物品说明和教学图文。",
     "platform": "Steam · Windows",
     "images": [
       [
@@ -349,8 +356,8 @@ const games = [
         "size": "2.63",
         "updated": "2026-12-26",
         "kind": "RC4 汉化包",
-        "target": "Windows Steam · Build 25958",
-        "note": "路径请避开加号。中英文存档分开，多份中文版通常共用 Geneforge 4 zh-CN Saves，试新版前先备份。可在启动器里填写中文角色名。",
+        "target": "Steam · Windows · Build 25958",
+        "note": "存档通常位于 Geneforge 4 zh-CN Saves 文件夹。多个中文副本可能共用进度，试用新版前请先备份。启动器支持输入中文角色名。",
         "steps": [
           "退出游戏，备份存档和设置。完整解压，保留补丁文件夹。需要 .NET Framework 4.8 和运行中的 Steam。",
           "运行 Install.cmd。选择未改动的英文原版，再选本机固定盘上尚不存在的短英文目录。避开 Steam 库、同步盘和加号。",
@@ -358,7 +365,8 @@ const games = [
         ],
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/patches-2026-12-26/Geneforge4-zh-Hans-RC4.zip"
       }
-    ]
+    ],
+    "save": "与英文版分开存档。同一用户的中文副本通常共用存档。"
   },
   {
     "name": "Geneforge 5",
@@ -372,7 +380,7 @@ const games = [
     ],
     "status": "RC 154913",
     "test": true,
-    "desc": "包含剧情、交易、技能和图鉴汉化。请用中文启动器生成区域地图，存档与原版分开。",
+    "desc": "界面、剧情对话、任务文本、技能说明和区域地图。",
     "platform": "Steam · Windows",
     "images": [
       [
@@ -395,8 +403,8 @@ const games = [
         "size": "1.73",
         "updated": "2026-12-26",
         "kind": "RC 154913 汉化包",
-        "target": "Windows Steam · Build 25959",
-        "note": "副本路径限 ASCII 字符，连末尾反斜杠最多 160 字符。备份副本的 Geneforge 5 Files。请从中文启动器进入，以正确生成地图。",
+        "target": "Steam · Windows · Build 25959",
+        "note": "存档位于中文副本的 Geneforge 5 Files 文件夹。副本路径限 ASCII 字符，含末尾反斜杠最多 160 个字符。请从中文启动器进入，以正确生成地图。",
         "steps": [
           "退出游戏，备份存档和设置。完整解压，保留补丁文件夹。需要 .NET Framework 4.8 和运行中的 Steam。",
           "运行 Install.cmd。选择未改动的英文原版，再选本机固定盘上尚不存在的短英文目录。避开 Steam 库、同步盘和加号。",
@@ -404,7 +412,8 @@ const games = [
         ],
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/patches-2026-12-26/GF5-zh-Hans-RC-20261226-154913.zip"
       }
-    ]
+    ],
+    "save": "与英文版分开存档。每个中文副本单独保存进度。"
   },
   {
     "name": "半人马座阿尔发星",
@@ -419,8 +428,8 @@ const games = [
     ],
     "test": true,
     "status": "RC2 测试版",
-    "desc": "支持原版和资料片《异星人交叉火力》。包含中文界面、科技百科、40 段影片字幕和 252 页中英对照手册。",
-    "platform": "Steam 行星组合包",
+    "desc": "本篇和资料片的界面、剧情、科技百科，另有 40 段影片字幕和 252 页中英对照手册。",
+    "platform": "Steam · Windows · 行星组合包",
     "images": [
       [
         "smac.png",
@@ -433,7 +442,7 @@ const games = [
     ],
     "versions": [
       {
-        "target": "1.0 RC2 · Steam 英文版 Build 12965079",
+        "target": "Steam · Windows · 行星组合包 · Build 12965079",
         "note": "RC2 离线安装测试版，支持原版及 Alien Crossfire。需要 64 位 Windows 10 / 11、.NET Framework 4.8 和 1.5 GB 可用空间。安装器未签名，请先核对来源和校验值。",
         "steps": [
           "退出游戏，保留存档备份。将整个 ZIP 解压到 Steam 游戏目录以外，保留 data 文件夹。",
@@ -447,7 +456,8 @@ const games = [
         "sha": "53ca8493d6a8b69578777e775e034b4f8ee1b20721c8830dfb865e865ccde8ca",
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/patches-2026-12-26/SMAC-zh-Hans-1.0-RC2-Steam-12965079.zip"
       }
-    ]
+    ],
+    "save": "与英文版分开存档。本篇与资料片各自保留自动存档。"
   },
   {
     "name": "圣杯骑士团 2",
@@ -459,8 +469,8 @@ const games = [
       "Augury of Chaos"
     ],
     "status": "2.02 整合包",
-    "desc": "2.02 整合包包含中文界面、战斗日志、百科、教程与《混沌预兆》战役汉化。Steam 2.03 兼容包仅提供字幕和图片，界面与战斗日志仍为英文。",
-    "platform": "2.02 主版 / 2.03 兼容版",
+    "desc": "2.02 整合包涵盖界面、战斗日志、百科、教程及战役。2.03 兼容包仅汉化部分对话字幕和图片。",
+    "platform": "Windows · 2.02 主版 / 2.03 兼容版",
     "images": [
       [
         "kotc202-2.jpg",
@@ -483,7 +493,7 @@ const games = [
           "Steam",
           "previous"
         ],
-        "target": "适用于 Windows 英文原版 2.02",
+        "target": "Windows · 英文原版 2.02",
         "note": "已整合基础汉化和资源更新，安装一次即可。覆盖界面、战斗日志、帮助百科、教程、战役对话和物品说明。部分人名及解谜线索保留英文。Steam 2.03 玩家请先核对版本，两个包不能叠加。",
         "steps": [
           "备份游戏目录和存档，退出游戏。准备干净的英文 2.02。若 Steam 游戏属性中提供 previous 旧版分支，可切换后等待下载完成，以安装器检查为准。",
@@ -499,7 +509,7 @@ const games = [
       },
       {
         "label": "2.03 兼容包",
-        "target": "适用于 Windows Steam 2.03 · Build 26686430",
+        "target": "Steam · Windows · 2.03 · Build 26686430",
         "note": "独立的部分汉化包，提供 2,135 处中文对话字幕、帮助图表和其他中文图片。原生界面、战斗日志及部分动态对话仍为英文。主页截图展示的是 2.02 中文界面。请勿叠加安装两个版本。",
         "steps": [
           "备份游戏目录和存档，准备干净的 Steam 2.03 英文版副本。",
@@ -513,6 +523,7 @@ const games = [
         "sha": "d807a4aa1c7696cb604317e71dc488f57dde712ae7af5af68c5876c8c98a2df2",
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/patches-2026-12-26/KotC2-zh-CN-Steam-2.03-Dialogue-and-Art.zip"
       }
-    ]
+    ],
+    "save": "两个版本都需自行备份存档。切换版本前请另存进度。"
   }
 ];

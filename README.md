@@ -1,4 +1,4 @@
-# 经典游戏汉化站
+# 非瑞克西亚书库
 
 [浏览汉化目录](https://eleshnorn86.github.io/) · [下载玩家补丁](https://github.com/eleshnorn86/eleshnorn86.github.io/releases) · [核对 SHA-256](SHA256SUMS.txt)
 

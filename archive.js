@@ -78,8 +78,9 @@ function createEntry(g){
   card.innerHTML='<button class="cover" aria-label="查看'+g.name+'截图"><img loading="lazy" alt="'+g.images[0][1]+
     '" src="images/'+g.images[0][0]+'"><span>[ '+(g.imageLabel||'查看截图')+' · '+g.images.length+' 张 ]</span></button>'+
     '<div class="card"><div class="row"><h3>'+title+'</h3><span class="badge '+
-    (g.test?'':'green')+'">'+g.status+'</span></div>'+description+'<p>'+g.desc+
-    '</p><div class="actions"><div class="metadata"><span>'+g.platform+'</span>'+date+'</div><button class="cta">'+pixel('down')+
+    (g.test?'':'green')+'">'+g.status+'</span></div>'+description+
+    '<dl class="facts"><dt>汉化范围</dt><dd>'+g.desc+'</dd><dt>存档方式</dt><dd>'+g.save+'</dd></dl>'+
+    '<div class="actions"><div class="metadata"><span>'+g.platform+'</span>'+date+'</div><button class="cta">'+pixel('down')+
     '版本与下载</button></div></div>';
   if(!g.imageLabel)card.querySelector('.cover').classList.add('uncropped');
   if(g.imageLabel)card.querySelector('.cover').classList.add('fullFrame');
@@ -165,8 +166,3 @@ function changeSize(delta){
 }
 by('smaller').onclick=()=>changeSize(-1);
 by('bigger').onclick=()=>changeSize(1);
-
-
-
-
-
