@@ -841,5 +841,40 @@ const games = [
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/library-20261226-947502459a9c/Thief2_CN_v1.0.5.zip"
       }
     ]
+  },
+  {
+    "name": "阿兹拉尔之泪",
+    "en": "Azrael's Tear",
+    "platform": "Steam · Windows",
+    "status": "1.0",
+    "desc": "菜单、操作提示、角色对白、物品说明和剧情字幕。",
+    "save": "中文版和英文版分别存档。",
+    "test": false,
+    "aliases": [],
+    "images": [
+      [
+        "shot-72441d654d3bc87b280449bd.png",
+        "游戏内截图"
+      ]
+    ],
+    "versions": [
+      {
+        "target": "Steam · Windows · Azrael's Tear",
+        "kind": "简体中文补丁",
+        "note": "包含菜单、操作提示、角色对白、物品说明和剧情字幕汉化以及可选的现代操控补丁。",
+        "steps": [
+          "1. 在 Windows 10 或 11 上安装 Steam 版《Azrael's Tear》。中文显示需要“Microsoft YaHei UI”（微软雅黑 UI）字体。",
+          "2. 将整个压缩包解压到 Steam 游戏目录以外的可写文件夹，双击 00 Install.cmd。如果程序找不到游戏，把 Steam 中 Azrael's Tear 的安装文件夹拖到 00 Install.cmd 上。",
+          "3. 双击 01 Play Original Controls.cmd 使用原版操作，或双击 02 Play Modern Controls.cmd 使用现代操作。两个版本都保留原版界面和英语配音，共用简体中文翻译。",
+          "安装程序从你的 Steam 版读取游戏数据，在解压目录的 Play 文件夹中生成两个可独立存档的版本。请保留这个文件夹。再次运行同一版本的安装程序会保留已有存档和设置。",
+          "如需沿用旧版存档，先退出游戏，再从旧版对应操作版本的 GAME\\AZRAEL 中复制存档索引 SGDNAME.DAT 和带数字编号的 SAVE*.DAT、RANIM*.ANM、DEDCHA*.SAV、NPC*.DAT 到新版对应目录。"
+        ],
+        "updated": "2026-11-20",
+        "file": "Azraels-Tear-Chinese.zip",
+        "sha": "f291ec7f3d497fdcf8eaab3c62a7c10c765b94742d9c2dc2edfcb611fc88472a",
+        "size": "11.4",
+        "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/library-20261226-f8530fd53539/Azraels-Tear-Chinese.zip"
+      }
+    ]
   }
 ];

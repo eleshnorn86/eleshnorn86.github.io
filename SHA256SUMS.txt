@@ -16,3 +16,4 @@ c8c21d93903702e9ade4d6b6bedddcdd71c1c35ecf932bca6c8b5ddc73455e8a  NWN-EE-Prophet
 d3bed65db568acaf4752cb301d2517752d63d5208f6b75124c4511124efd2efa  LoG2ZH-0.9.0-beta.zip
 d807a4aa1c7696cb604317e71dc488f57dde712ae7af5af68c5876c8c98a2df2  KotC2-zh-CN-Steam-2.03-Dialogue-and-Art.zip
 e42032dd8743c3c1f4d7cc75bfa739df6d1fbf593de050364b614ad6613d772b  Gothic-II-NotR-zh-CN-All-4-UI4.zip
+f291ec7f3d497fdcf8eaab3c62a7c10c765b94742d9c2dc2edfcb611fc88472a  Azraels-Tear-Chinese.zip
