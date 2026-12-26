@@ -378,7 +378,7 @@ const games = [
       "基因熔炉5",
       "GF5"
     ],
-    "status": "RC 154913",
+    "status": "RC 6",
     "test": true,
     "desc": "界面、剧情对话、任务文本、技能说明和区域地图。",
     "platform": "Steam · Windows",
