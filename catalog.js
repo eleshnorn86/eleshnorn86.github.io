@@ -578,7 +578,7 @@ const games = [
     ]
   },
   {
-    "name": "先知系列",
+    "name": "先知",
     "en": "Prophet",
     "parent": "无冬之夜：加强版",
     "aliases": [
@@ -645,6 +645,7 @@ const games = [
         ],
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/nwn-ee-prophet-20261219/NWN-EE-Prophet-zh-CN-20261219.zip"
       }
-    ]
+    ],
+    "test": false
   }
 ];
