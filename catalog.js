@@ -647,5 +647,161 @@ const games = [
       }
     ],
     "test": false
+  },
+  {
+    "name": "哥特王朝2",
+    "en": "Gothic 2",
+    "aliases": [
+      "G2",
+      "哥特2",
+      "哥特王朝 II",
+      "哥特 II",
+      "Gothic II",
+      "Gothic II Gold",
+      "Night of the Raven",
+      "NotR",
+      "乌鸦之夜",
+      "社区补丁",
+      "SP33",
+      "10042765"
+    ],
+    "status": "1.0",
+    "test": false,
+    "platform": "Steam · Windows",
+    "imageLabel": "UI3 实机",
+    "desc": "本体与《乌鸦之夜》合并战役。含原版轻修、原版纯汉化、社区补丁 SP33 汉化和 SP33 加修版（另含 8 项修复）。",
+    "save": "四个中文版和英文版分别存档。续玩时请选择原编号，存档不会自动迁移。",
+    "images": [
+      [
+        "g2-112.jpg",
+        "哥特王朝 2 · 主菜单（UI3 实机）"
+      ],
+      [
+        "g2-116.jpg",
+        "哥特王朝 2 · 对白字幕（UI3 实机）"
+      ],
+      [
+        "g2-114.jpg",
+        "哥特王朝 2 · 对话选项（UI3 实机）"
+      ],
+      [
+        "g2-119.jpg",
+        "哥特王朝 2 · 任务日志（UI3 实机）"
+      ],
+      [
+        "g2-120.jpg",
+        "哥特王朝 2 · 人物属性（UI3 实机）"
+      ]
+    ],
+    "versions": [
+      {
+        "label": "UI4 四版完整包",
+        "kind": "UI4 完整包",
+        "target": "Steam 英文黄金版 · Windows 10/11 x64 · Build 10042765",
+        "note": "新装或没有 UI3 原始 ZIP 时选此包。保留英语配音，不含独立 Classic 战役。图形启动器需要 .NET Framework 4.8，每个副本约需 4 GB。UI4 已通过离线检查，实机截图来自 UI3。",
+        "steps": [
+          "备份存档，退出游戏并保持 Steam 运行。解压到游戏安装目录以外的空文件夹，保留全部子目录。",
+          "打开 Gothic2ZH.exe，核对包含 Data 和 system 的英文版 Gothic II 目录。也可用 Start.cmd 启动。",
+          "初玩推荐 1 号原版轻修，2 号保留原版脚本，3 号使用 SP33，4 号在 SP33 上另加 8 项修复。四版不能叠装。",
+          "点击“准备并启动”。已有副本请选择原编号，再点“仅准备副本”。首次启动若卡在 First start!，请等待启动器提示后重试。"
+        ],
+        "updated": "2026-12-26",
+        "file": "Gothic-II-NotR-zh-CN-All-4-UI4.zip",
+        "size": "143.7",
+        "sha": "e42032dd8743c3c1f4d7cc75bfa739df6d1fbf593de050364b614ad6613d772b",
+        "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/gothic-ii-archolos-20261226/Gothic-II-NotR-zh-CN-All-4-UI4.zip"
+      },
+      {
+        "label": "UI3 → UI4 升级包",
+        "kind": "UI3 升级包",
+        "target": "仅限保留了 12 月 20 日 UI3 原始 ZIP 的玩家",
+        "note": "升级工具读取旧 ZIP，生成与 UI4 完整包校验值相同的新 ZIP。仅保留了解压目录或游戏副本时，请直接下载 UI4 完整包。",
+        "steps": [
+          "确认已保留 Gothic-II-NotR-zh-CN-All-4-UI3.zip 原始文件，在同一磁盘预留至少 160 MB。",
+          "解压本升级包，运行 UpgradeUI3.exe，选择旧 ZIP。生成的 UI4 完整 ZIP 位于旧文件旁，原文件不变。",
+          "将新 ZIP 解压到独立空目录，运行 Gothic2ZH.exe，选择原版本编号并点击“仅准备副本”。请先备份存档。"
+        ],
+        "updated": "2026-12-26",
+        "file": "Gothic-II-NotR-zh-CN-UI3-to-UI4.zip",
+        "size": "13.8",
+        "sha": "2cde691dc9d4c14fa3e6de99aa186b2fa72d26ad5f016f9d6cf222efab701637",
+        "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/gothic-ii-archolos-20261226/Gothic-II-NotR-zh-CN-UI3-to-UI4.zip"
+      }
+    ]
+  },
+  {
+    "name": "米尔塔纳编年史：阿克洛斯",
+    "en": "The Chronicles of Myrtana: Archolos",
+    "parent": "哥特王朝2",
+    "aliases": [
+      "Archolos",
+      "阿克洛斯编年史",
+      "米尔塔纳编年史",
+      "阿克洛斯",
+      "Myrtana",
+      "Gothic II",
+      "Gothic 2",
+      "哥特2",
+      "G2",
+      "模组",
+      "MOD",
+      "27583160",
+      "1467450"
+    ],
+    "status": "2.0.1 Fix1",
+    "test": false,
+    "platform": "Steam · Windows · 2.0.1",
+    "desc": "独立剧情模组。汉化界面、剧情对白、任务日志、物品说明、地图图例与牌名，保留波兰语配音。",
+    "save": "与哥特王朝2、英文版及旧版 2.0 分开存档。可沿用 2.0.1 中文副本，不自动迁移旧存档。",
+    "images": [
+      [
+        "archolos-main.png",
+        "阿克洛斯 · 主菜单（2.0.1 实机）"
+      ],
+      [
+        "archolos-intro2.png",
+        "阿克洛斯 · 片头字幕（2.0.1 实机）"
+      ],
+      [
+        "archolos-ship.png",
+        "阿克洛斯 · 船舱对白（2.0.1 实机）"
+      ],
+      [
+        "archolos-status.png",
+        "阿克洛斯 · 人物属性（2.0.1 实机）"
+      ],
+      [
+        "archolos-controls2.png",
+        "阿克洛斯 · 操作设置（2.0.1 实机）"
+      ]
+    ],
+    "versions": [
+      {
+        "kind": "2.0.1 Fix1 整合包",
+        "target": "Steam 英文版 Archolos 2.0.1 · Windows · Build 27583160",
+        "note": "请单独安装 Steam 版 Archolos，无需安装哥特王朝2的汉化包。Fix1 修复首次准备时误报缓存文件缺失的问题。少量按键名和引擎提示保留英文。非官方免费汉化，限非商业使用。",
+        "links": [
+          [
+            "Steam 游戏页",
+            "https://store.steampowered.com/app/1467450/"
+          ],
+          [
+            "zFont 1.0.4 离线下载",
+            "https://github.com/hedin77/zFont/releases/tag/1.0.4"
+          ]
+        ],
+        "steps": [
+          "在 Steam 中将 Archolos 语言设为 English。退出游戏并保持 Steam 运行，系统盘预留 7 GB。需要 Windows 10/11 x64 与 .NET Framework 4.8。",
+          "完整解压，打开 ArcholosZH.exe。核对英文版目录，选择显示方式，点击“准备并启动”。不要叠加旧版文本或界面补丁。",
+          "首次准备会下载并校验 zFont。离线时请先将 zFont-1.0.4_G2A_base.7z 放到启动器旁，保留原文件名。",
+          "已安装 2.0.1 的玩家可点击“仅准备副本”。以后从同一启动器进入游戏。备份时点击“查看存档”，退出游戏后复制整个存档文件夹。"
+        ],
+        "updated": "2026-12-22",
+        "file": "Archolos-2.0.1-zh-CN-27583160-Fix1.zip",
+        "size": "18.9",
+        "sha": "a9d4f8853fc13afef4d22848f914249d176c936ae4cfdea01bb076786e2116b9",
+        "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/gothic-ii-archolos-20261226/Archolos-2.0.1-zh-CN-27583160-Fix1.zip"
+      }
+    ]
   }
 ];
