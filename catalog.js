@@ -190,7 +190,7 @@ const games = [
       "基因熔炉1",
       "GF1"
     ],
-    "status": "RC7a",
+    "status": "RC 7",
     "test": true,
     "desc": "界面、剧情对话、任务文本、角色属性和区域说明。",
     "platform": "Steam · Windows",
@@ -237,7 +237,7 @@ const games = [
       "基因熔炉2",
       "GF2"
     ],
-    "status": "RC06B",
+    "status": "RC 6",
     "test": true,
     "desc": "界面、剧情对话、任务文本、冒险日志和战斗指令。",
     "platform": "Steam · Windows",
@@ -284,7 +284,7 @@ const games = [
       "基因熔炉3",
       "GF3"
     ],
-    "status": "RC5",
+    "status": "RC 5",
     "test": true,
     "desc": "界面、剧情对话、任务文本、角色属性和生物图鉴。",
     "platform": "Steam · Windows",
@@ -331,7 +331,7 @@ const games = [
       "基因熔炉4",
       "GF4"
     ],
-    "status": "RC4",
+    "status": "RC 4",
     "test": true,
     "desc": "界面、剧情对话、任务文本、物品说明和教学图文。",
     "platform": "Steam · Windows",
@@ -801,6 +801,44 @@ const games = [
         "size": "18.9",
         "sha": "a9d4f8853fc13afef4d22848f914249d176c936ae4cfdea01bb076786e2116b9",
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/gothic-ii-archolos-20261226/Archolos-2.0.1-zh-CN-27583160-Fix1.zip"
+      }
+    ]
+  },
+  {
+    "name": "神偷 II：金属时代",
+    "en": "Thief II: The Metal Age",
+    "platform": "Steam · Windows",
+    "status": "1.0.5",
+    "desc": "任务目标、书信、游戏对白和播片字幕。",
+    "save": "中文版和英文版分别存档。",
+    "test": false,
+    "aliases": [
+      "TMA",
+      "T2",
+      "Thief 2",
+      "211740"
+    ],
+    "images": [
+      [
+        "shot-bf39232c1c56c8b48ac601d5.png",
+        "主界面"
+      ]
+    ],
+    "versions": [
+      {
+        "target": "Steam · Windows · Thief II: The Metal Age",
+        "kind": "简体中文补丁",
+        "note": "本版重排原版战役的任务目标、书信、游戏对白和播片字幕。只有确认有翻页界面的书信才会增加页数，货签等屏幕提示完整保留在原页。屏幕提示使用较紧凑的字号，以便完整显示长文本。播片保留全部台词和字幕入点，5 条字幕在相邻空档内延长尾点。游戏对白保留声音标识和原有时间参数。",
+        "steps": [
+          "安装要求：已安装《神偷 2》及 T2Fix / T2Fix Lite，NewDark 为 1.29。",
+          "退出游戏，将 ZIP 完整解压到游戏目录以外的文件夹。双击安装汉化.cmd，输入包含 Thief2.exe 的游戏目录并按回车（Steam 默认使用 steamapps\\common\\thief_2）。",
+          "卸载时，从补丁解压目录双击卸载汉化.cmd，输入同一游戏目录。"
+        ],
+        "updated": "2026-12-11",
+        "file": "Thief2_CN_v1.0.5.zip",
+        "sha": "831df1e0d9d1b3385ecc80d084d26667acc8a0174e2ba7b89bad2c2ed9c3441b",
+        "size": "12.5",
+        "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/library-20261226-947502459a9c/Thief2_CN_v1.0.5.zip"
       }
     ]
   }
