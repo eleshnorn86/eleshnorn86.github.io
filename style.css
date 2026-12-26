@@ -76,6 +76,12 @@ article:nth-child(even){background:#f1f6fd}
 .cover img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid #142c4a}
 .cover span{display:block;margin:4px 0 0}
 .cover:hover{background:#fff1b0}
+.cover .folio{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;min-height:150px;margin:0;padding:18px 12%;background:radial-gradient(ellipse at center,#fff8cf,#ead5a1 74%,#c8a56b);border:4px double #6a5032;box-shadow:inset 0 0 0 3px #ffe8af,inset 0 0 0 4px #a48250;color:#422508}
+.folio small{font:700 10px Georgia,serif;letter-spacing:1.4px;color:#71421a}
+.folio strong{font:700 1.35rem SimSun,serif;letter-spacing:4px;border-block:1px solid #98673a;padding:4px 13px}
+.cover .folio span{font:700 1rem/1.6 KaiTi,serif;margin:0;text-wrap:balance}
+#passages p{line-height:1.9}
+#passages p:last-child{margin-bottom:0}
 .card{min-width:0}
 .row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
 h3{line-height:1.45;font-size:1.27rem}

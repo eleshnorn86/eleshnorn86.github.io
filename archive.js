@@ -75,8 +75,11 @@ function createEntry(g){
   const status='<span class="badge '+(g.test?'':'green')+'">'+g.status+'</span>';
   const description=g.en===g.name?'':'<div class="en" lang="en">'+g.en+'</div>';
   const card=document.createElement('article');
-  card.innerHTML='<button class="cover" aria-label="查看'+g.name+'截图"><img loading="lazy" alt="'+g.images[0][1]+
-    '" src="images/'+g.images[0][0]+'"><span>[ '+(g.imageLabel||'查看截图')+' · '+g.images.length+' 张 ]</span></button>'+
+  const preview=g.samples?'译文':'截图';
+  const content=g.samples?
+    '<span class="folio"><small>NEVERWINTER NIGHTS</small><strong>'+g.samples[0][0]+'</strong><span>'+g.samples[0][1].split('。')[0]+'。</span></span><span>[ 译文选读 · '+g.samples.length+' 则 ]</span>':
+    '<img loading="lazy" alt="'+g.images[0][1]+'" src="images/'+g.images[0][0]+'"><span>[ '+(g.imageLabel||'查看截图')+' · '+g.images.length+' 张 ]</span>';
+  card.innerHTML='<button class="cover" aria-label="查看'+g.name+preview+'">'+content+'</button>'+
     '<div class="card"><div class="row"><h3>'+title+'</h3><span class="badge '+
     (g.test?'':'green')+'">'+g.status+'</span></div>'+description+
     '<dl class="facts"><dt>汉化范围</dt><dd>'+g.desc+'</dd><dt>存档方式</dt><dd>'+g.save+'</dd></dl>'+
@@ -86,13 +89,25 @@ function createEntry(g){
   if(g.imageLabel)card.querySelector('.cover').classList.add('fullFrame');
   const row=document.createElement('tr');
   row.innerHTML='<th scope="row">'+title+' '+(g.test?status:'')+description+'</th><td class="platform">'+g.platform+'</td>'+
-    '<td class="date">'+date+'</td><td><div class="shortcuts"><button class="pictures" aria-label="查看'+g.name+'截图">截图</button>'+
+    '<td class="date">'+date+'</td><td><div class="shortcuts"><button class="pictures" aria-label="查看'+g.name+preview+'">'+preview+'</button>'+
     '<button class="cta" aria-label="'+g.name+'版本与下载">'+pixel('down')+'下载</button></div></td>';
   const common=[g.name,g.en,...(g.aliases||[]),g.platform,g.status].map(normalize);
   const versions=g.versions.map(v=>[v.file,v.label,v.target,v.kind,v.updated,...(v.keywords||[])].filter(Boolean).map(normalize));
   const entry={game:g,updated,item,card,row,common,versions,preferred:0};
   for(const node of [row,card]){
-    node.querySelector('.cover,.pictures').onclick=()=>showGallery(g.images);
+    node.querySelector('.cover,.pictures').onclick=()=>{
+      if(!g.samples)return showGallery(g.images);
+      by('readingTitle').textContent=g.name+' · 译文选读';
+      by('passages').replaceChildren();
+      for(const [name,text] of g.samples){
+        const heading=document.createElement('h3'),body=document.createElement('p');
+        heading.textContent=name;
+        body.textContent=text;
+        by('passages').append(heading,body);
+      }
+      by('reading').showModal();
+      by('reading').scrollTop=0;
+    };
     node.querySelector('.openGame').onclick=node.querySelector('.cta').onclick=()=>openDetail(g,entry.preferred);
   }
   return entry;
@@ -148,6 +163,7 @@ by('sort').onchange=()=>setOrder(by('sort').value);
 by('byName').onclick=()=>setOrder(by('sort').value==='zh'?'zhBack':'zh');
 by('byDate').onclick=()=>setOrder(by('sort').value==='latest'?'earliest':'latest');
 for(const id of ['grid','list'])by(id).onclick=()=>{view=id;render();saveSettings();};
+by('query').value=new URLSearchParams(location.search).get('q')||'';
 render();
 document.querySelectorAll('[data-help]').forEach(button=>button.onclick=()=>{
   const n=Number(button.dataset.help);

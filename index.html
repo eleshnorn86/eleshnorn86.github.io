@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>非瑞克西亚书库</title>
 <meta name="description" content="经典 PC 游戏简体中文汉化补丁、实机截图、版本说明与安装指南。">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=nwn1">
 <link rel="icon" href="images/disk.svg">
 </head>
 <body>
@@ -72,7 +72,7 @@
         <th scope="col"><button id="byName">游戏名称 <span></span></button></th>
         <th scope="col">适用版本</th>
         <th scope="col"><button id="byDate">更新日期 <span></span></button></th>
-        <th scope="col">截图与下载</th>
+        <th scope="col">预览与下载</th>
       </tr></thead>
       <tbody id="rows"></tbody>
     </table>
@@ -89,6 +89,10 @@
   <div class="title"><i class="pixel diskette"></i><h2 id="title"></h2><button class="close" aria-label="关闭">×</button></div>
   <div class="paper"><div class="options" id="options"></div><section id="info"></section></div>
 </dialog>
+<dialog id="reading" aria-labelledby="readingTitle">
+  <div class="title"><i class="pixel book"></i><h2 id="readingTitle">译文选读</h2><button class="close" aria-label="关闭">×</button></div>
+  <div class="paper" id="passages"></div>
+</dialog>
 <dialog id="gallery" aria-label="实机截图">
   <div class="title"><i class="pixel photo"></i><h2>截图欣赏</h2><button class="close" aria-label="关闭">×</button></div>
   <img id="shot" alt="">
@@ -99,10 +103,10 @@
   <div class="paper">
     <section><h3>应该下载哪个版本？</h3><p>先核对游戏版本、语言和 Steam 构建号。打开“版本与下载”查看每个包的要求。如果你的版本没有列出，请保留原有游戏和存档，避免混装。部分 RC 包保留制作时的“本地验证”提示，供玩家测试，尚未逐场景通关。请勿分发安装后生成的游戏副本。</p></section>
     <section><h3>如何校验补丁文件？</h3><p>在下载文件夹里打开 PowerShell，输入下面的命令，将文件名换成你下载的 ZIP 名称。</p><code>Get-FileHash -Algorithm SHA256 "补丁文件名.zip"</code><p>对照下载按钮下方的 SHA-256，字母大小写不影响结果。如果不一致，请暂停安装并核实文件来源。</p></section>
-    <section><h3>如何恢复原版游戏？</h3><p>退出游戏，先备份存档与设置。使用独立副本时，直接从 Steam 启动英文原版即可。删除中文副本请使用对应版本的卸载工具。与原版共用的存档不会自动回退。《半人马座阿尔发星》使用独立副本，可以直接启动原版。《圣杯骑士团 2》2.02 整合包请运行 Uninstall.cmd，选中安装时的 KotC2.exe。2.03 兼容包请恢复安装前备份。</p></section>
+    <section><h3>如何恢复原版游戏？</h3><p>退出游戏，先备份存档与设置。使用独立副本时，直接从 Steam 启动英文原版即可。删除中文副本请使用对应版本的卸载工具。与原版共用的存档不会自动回退。《半人马座阿尔发星》使用独立副本，可以直接启动原版。《无冬之夜：加强版》请按随包说明 D 节恢复原文件，再验证游戏完整性。《圣杯骑士团 2》2.02 整合包请运行 Uninstall.cmd，选中安装时的 KotC2.exe。2.03 兼容包请恢复安装前备份。</p></section>
   </div>
 </dialog>
-<script src="catalog.js"></script>
-<script src="archive.js"></script>
+<script src="catalog.js?v=nwn1"></script>
+<script src="archive.js?v=nwn1"></script>
 </body>
 </html>
