@@ -25,7 +25,8 @@ by('gallery').onkeydown=e=>{
 function showVersion(n){
   const v=current.versions[n];
   [...by('options').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n));
-  by('info').innerHTML='<h3>'+v.target+'</h3><p>'+v.note+'</p><h3>安装步骤</h3><ol>'+
+  const links=v.links?'<div class="dependencies">'+v.links.map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a>').join('')+'</div>':'';
+  by('info').innerHTML='<h3>'+v.target+'</h3><p>'+v.note+'</p>'+links+'<h3>安装步骤</h3><ol>'+
     v.steps.map(s=>'<li>'+s+'</li>').join('')+
     '</ol><a class="cta" download href="'+(v.url)+'">'+pixel('down')+
     '下载'+v.kind+' · '+v.size+' MiB</a><details><summary>文件名与 SHA-256 校验值</summary><code>'+
@@ -69,45 +70,32 @@ function createEntry(g){
   const updated=g.versions.map(v=>v.updated||'').sort().at(-1);
   const date=updated?'<time datetime="'+updated+'">'+updated+'</time>':'日期未录入';
   const item=document.createElement('button');
-  item.innerHTML=pixel('file')+g.name;
+  if(g.parent)item.className='module-item';
+  item.innerHTML=pixel('file')+(g.parent?'模组 · ':'')+g.name;
   item.onclick=()=>selectGame(g);
   const title='<button class="openGame">'+g.name+'</button>';
-  const status='<span class="badge '+(g.test?'':'green')+'">'+g.status+'</span>';
+  const status='<span class="badge '+(g.parent?'mod':g.test?'':'green')+'">'+g.status+'</span>';
   const description=g.en===g.name?'':'<div class="en" lang="en">'+g.en+'</div>';
   const card=document.createElement('article');
-  const preview=g.samples?'译文':'截图';
-  const content=g.samples?
-    '<span class="folio"><small>NEVERWINTER NIGHTS</small><strong>'+g.samples[0][0]+'</strong><span>'+g.samples[0][1].split('。')[0]+'。</span></span><span>[ 译文选读 · '+g.samples.length+' 则 ]</span>':
-    '<img loading="lazy" alt="'+g.images[0][1]+'" src="images/'+g.images[0][0]+'"><span>[ '+(g.imageLabel||'查看截图')+' · '+g.images.length+' 张 ]</span>';
+  const preview='截图';
+  const content='<img loading="lazy" alt="'+g.images[0][1]+'" src="images/'+g.images[0][0]+'"><span>[ '+(g.imageLabel||'查看截图')+' · '+g.images.length+' 张 ]</span>';
   card.innerHTML='<button class="cover" aria-label="查看'+g.name+preview+'">'+content+'</button>'+
     '<div class="card"><div class="row"><h3>'+title+'</h3><span class="badge '+
-    (g.test?'':'green')+'">'+g.status+'</span></div>'+description+
+    (g.parent?'mod':g.test?'':'green')+'">'+g.status+'</span></div>'+description+
     '<dl class="facts"><dt>汉化范围</dt><dd>'+g.desc+'</dd><dt>存档方式</dt><dd>'+g.save+'</dd></dl>'+
     '<div class="actions"><div class="metadata"><span>'+g.platform+'</span>'+date+'</div><button class="cta">'+pixel('down')+
     '版本与下载</button></div></div>';
   if(!g.imageLabel)card.querySelector('.cover').classList.add('uncropped');
   if(g.imageLabel)card.querySelector('.cover').classList.add('fullFrame');
   const row=document.createElement('tr');
-  row.innerHTML='<th scope="row">'+title+' '+(g.test?status:'')+description+'</th><td class="platform">'+g.platform+'</td>'+
+  row.innerHTML='<th scope="row">'+title+' '+(g.test||g.parent?status:'')+description+'</th><td class="platform">'+g.platform+'</td>'+
     '<td class="date">'+date+'</td><td><div class="shortcuts"><button class="pictures" aria-label="查看'+g.name+preview+'">'+preview+'</button>'+
     '<button class="cta" aria-label="'+g.name+'版本与下载">'+pixel('down')+'下载</button></div></td>';
-  const common=[g.name,g.en,...(g.aliases||[]),g.platform,g.status].map(normalize);
+  const common=[g.name,g.en,g.parent||'',...(g.aliases||[]),g.platform,g.status].map(normalize);
   const versions=g.versions.map(v=>[v.file,v.label,v.target,v.kind,v.updated,...(v.keywords||[])].filter(Boolean).map(normalize));
   const entry={game:g,updated,item,card,row,common,versions,preferred:0};
   for(const node of [row,card]){
-    node.querySelector('.cover,.pictures').onclick=()=>{
-      if(!g.samples)return showGallery(g.images);
-      by('readingTitle').textContent=g.name+' · 译文选读';
-      by('passages').replaceChildren();
-      for(const [name,text] of g.samples){
-        const heading=document.createElement('h3'),body=document.createElement('p');
-        heading.textContent=name;
-        body.textContent=text;
-        by('passages').append(heading,body);
-      }
-      by('reading').showModal();
-      by('reading').scrollTop=0;
-    };
+    node.querySelector('.cover,.pictures').onclick=()=>showGallery(g.images);
     node.querySelector('.openGame').onclick=node.querySelector('.cta').onclick=()=>openDetail(g,entry.preferred);
   }
   return entry;
@@ -124,7 +112,12 @@ function matches(entry,terms){
 function render(){
   const order=by('sort').value;
   const query=by('query').value.trim().split(/\s+/).map(normalize).filter(Boolean);
-  const results=entries.filter(e=>matches(e,query)).sort((a,b)=>compare[order](a,b)||compare.zh(a,b));
+  const filtered=entries.filter(e=>matches(e,query));
+  const parentOf=e=>filtered.find(p=>p.game.name===e.game.parent)||e;
+  const results=filtered.sort((a,b)=>{
+    const pa=parentOf(a),pb=parentOf(b);
+    return compare[order](pa,pb)||compare.zh(pa,pb)||Number(!!a.game.parent)-Number(!!b.game.parent)||compare.zh(a,b);
+  });
   const chosen=results.filter(e=>!selected||e.game===selected);
   const root=by('tree').firstElementChild;
   root.setAttribute('aria-pressed',selected===null);
@@ -144,7 +137,9 @@ function render(){
     btn.parentElement.setAttribute('aria-sort',dir);
     btn.querySelector('span').textContent=dir==='ascending'?'▲':dir==='descending'?'▼':'↕';
   }
-  by('count').textContent=chosen.length+' 款游戏 / '+chosen.reduce((sum,e)=>sum+e.game.versions.length,0)+' 个补丁包';
+  const mods=chosen.filter(e=>e.game.parent).length;
+  const total=chosen.reduce((sum,e)=>sum+e.game.versions.length,0);
+  by('count').textContent=[chosen.length>mods?(chosen.length-mods)+' 款游戏':'',mods?mods+' 个模组':'',total+' 个补丁包'].filter(Boolean).join(' / ');
 }
 function selectGame(game){
   selected=game;

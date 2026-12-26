@@ -544,19 +544,18 @@ const games = [
     "desc": "界面、规则说明、原版战役、《古城阴影》《幽城魔影》及部分官方模组。保留原版规则。",
     "save": "沿用原版存档目录。安装前请备份存档和已有模组。",
     "platform": "Steam · Windows",
-    "images": [],
-    "samples": [
+    "images": [
       [
-        "游侠",
-        "游侠是技艺高超的追踪者和猎人，以森林为家。他们的战斗技巧近似于战士，不过他们缺少后者对战斗技艺的专注。相对地，游侠把他们的技术和训练集中在一类特定的敌人身上——他们对这类生物怀有复仇之恨，优先猎杀它们。游侠通常扮演保护者的角色，帮助那些居住或者是行经森林里的人。他的技术允许他安静地在阴影中移动，特别是在野外，他同时对于某些种类的生物有专门的知识。最后，一个经验丰富的游侠会因为与自然的联系而得到自然界之力，使他能够施展神术，就像德鲁伊一样。而且他也像德鲁伊一样，常有动物伙伴相伴。"
+        "nwn-original.jpg",
+        "无冬之夜 · 哀泣之死"
       ],
       [
-        "海姆要塞",
-        "海姆要塞座落于无冬城东南方，只有大概不到一天的路程，这里是侍奉护卫之神的设防修道院。这个修道院的创立时间大约在谷地历1340年代中期，由深水城的疯狂冒险者团体的退休成员杜马尔·艾拉建立。现在，它已经成为拥有超过七百位忠实信徒、时刻保持警戒的聚居地。这里的人自行耕种、放牛，挖深井取水，巡逻警戒。他们会给予受土匪或者怪物袭扰或因此精疲力竭的旅人庇护。"
+        "nwn-sou.jpg",
+        "无冬之夜 · 古城阴影"
       ],
       [
-        "魔法飞弹魔杖",
-        "相传，第一位将魔法飞弹封入这类物品的法师，因为被指控把奥术力量的基本手段传给大众，遭到了肢解分尸。大部分法师和术士都对这种说法嗤之以鼻。他们说，要是如今每个制造魔杖的工匠都被杀死，那么确实只有极少数人能接触到魔法了。"
+        "nwn-hotu.jpg",
+        "无冬之夜 · 幽城魔影"
       ]
     ],
     "versions": [
@@ -575,6 +574,76 @@ const games = [
           "回退时按包内说明 D 节核对新增文件，恢复备份并验证游戏完整性。请保留个人存档和其他模组。"
         ],
         "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/nwn-ee-vanilla-20261219/NWN-EE-zh-CN-Vanilla-20261219.zip"
+      }
+    ]
+  },
+  {
+    "name": "先知系列",
+    "en": "Prophet",
+    "parent": "无冬之夜：加强版",
+    "aliases": [
+      "无冬之夜",
+      "NWN",
+      "NWN:EE",
+      "Neverwinter Nights",
+      "Baldecaran",
+      "模组",
+      "MOD",
+      "先知系列汉化",
+      "不可违逆",
+      "凭君王与凡人之志",
+      "哀恸世纪",
+      "命定之事"
+    ],
+    "status": "无冬之夜模组",
+    "desc": "序章及第一至第三章的剧情对话、任务日志、书籍、物品说明与谜题提示。需另装基础汉化和模组资源。",
+    "save": "沿用模组存档。部分修正需读取进入相关区域前的存档。",
+    "platform": "NWN:EE · Windows",
+    "images": [
+      [
+        "prophet-road.jpg",
+        "先知 · 路标提示（早期实测）"
+      ],
+      [
+        "prophet-prologue.jpg",
+        "先知 · 序章《不可违逆》"
+      ],
+      [
+        "prophet-sign.jpg",
+        "先知 · 路标详情（早期实测）"
+      ]
+    ],
+    "versions": [
+      {
+        "target": "无冬之夜：加强版 · 剧情模组",
+        "updated": "2026-12-19",
+        "kind": "《先知》四章汉化包",
+        "size": "24.1",
+        "file": "NWN-EE-Prophet-zh-CN-20261219.zip",
+        "sha": "c8c21d93903702e9ade4d6b6bedddcdd71c1c35ecf932bca6c8b5ddc73455e8a",
+        "note": "原作 Baldecaran，中文翻译 Elesh Norn。含《不可违逆》《凭君王与凡人之志》《哀恸世纪》《命定之事》四个中文模组及专用对话表。需另装基础汉化、CEP、系列 HAK 和音乐包。",
+        "links": [
+          [
+            "纯净版基础汉化",
+            "?q=NWN1"
+          ],
+          [
+            "CEP 资源",
+            "https://neverwintervault.org/cep"
+          ],
+          [
+            "先知 HAK 与音乐",
+            "https://neverwintervault.org/project/nwn1/hakpak/haks-and-music-prophet-series"
+          ]
+        ],
+        "steps": [
+          "先装纯净版基础汉化，选择“简体中文”并重启。退出游戏后备份存档与旧版模组。旧 GBK 汉化不适用。",
+          "在“文档 → Neverwinter Nights”下，将 CEP 1、CEP 2 和 Prophet0 至 Prophet3 的 HAK 文件放入 hak，音乐放入 music。序章与第一章使用 CEP 1，后两章使用 CEP 2。",
+          "解压汉化包，把 prophet_cn_new 内的 modules 和 tlk 文件夹合并到同一用户目录。保留四个模组的原文件名，切勿用 prophet_zh.tlk 覆盖本体的 dialog.tlk。",
+          "进入“创建新档 → 本地”，选择 Prophet - Prologue 开始。需要亲自念咒时，只输入括号内的英文，保留空格和连字符。",
+          "回退时退出游戏，恢复备份的模组与专用对话表。"
+        ],
+        "url": "https://github.com/eleshnorn86/eleshnorn86.github.io/releases/download/nwn-ee-prophet-20261219/NWN-EE-Prophet-zh-CN-20261219.zip"
       }
     ]
   }
